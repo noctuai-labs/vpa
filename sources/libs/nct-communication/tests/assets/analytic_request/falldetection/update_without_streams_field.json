@@ -1,0 +1,18 @@
+{
+  "message": {
+    "payload": {
+      "action": "UPDATE",
+      "streamID": "8523df86-2dbb-11ed-a261-0242ac120002",
+      "appID": "aecdd78a-2873-11ed-a261-0242ac120002",
+      "analytics": ["FallDetection"],
+      "analytics_settings": {
+        "FallDetection": {
+          "detectionThreshold": 0.5,
+          "fallThreshold": 0.5
+        }
+      }
+    },
+    "system": "Backend",
+    "timestamp": "{{TIMESTAMP}}"
+  }
+}

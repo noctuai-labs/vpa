@@ -1,0 +1,24 @@
+{
+  "message" : {
+    "timestamp" : "2022-09-14T19:47:47.163+00:00",
+    "system" : "Backend",
+    "payload" : {
+      "action" : "START",
+      "streamID" : "PPECam",
+      "appID" : "AppID",
+      "stream" : {
+        "uri" : "rtsp://192.0.2.10:554/stream",
+        "username" : "camera-user",
+        "password" : "replace-me"
+      },
+      "analytics" : [ "PPE" ],
+      "analytics_settings" : {
+        "PPE" : {
+          "personDetectionThreshold" : 0.7,
+          "hatThreshold" : 0.5,
+          "vestThreshold" : 0.5
+        }
+      }
+    }
+  }
+}

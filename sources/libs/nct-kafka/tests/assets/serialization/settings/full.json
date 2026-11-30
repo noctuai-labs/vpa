@@ -1,0 +1,5 @@
+{
+  "bootstrapServers": "kafka1:9092,kafka2:9092",
+  "groupID": "not-default",
+  "maxRetries": 3
+}

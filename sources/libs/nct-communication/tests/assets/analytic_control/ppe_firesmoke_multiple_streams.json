@@ -1,0 +1,31 @@
+{
+  "appID": "aecdd78a-2873-11ed-a261-0242ac120002",
+  "requestID": "1b2c5850-ccf2-47be-a558-c4515325126d",
+  "streams": {
+    "870739a7-7b53-4037-83a3-56a56bc7a9eb": {
+      "stream": {
+        "name": "stream1",
+        "uri": "rtsp://192.168.1.1:554/fhd"
+      },
+      "analytics": {
+        "fireSmoke": {
+          "fireThreshold": 0.5,
+          "smokeThreshold": 0.5
+        }
+      }
+    },
+    "af129bce-66a4-4177-817a-071785e0ffbf": {
+      "stream": {
+        "name": "stream2",
+        "uri": "rtsp://192.168.1.2:554/fhd"
+      },
+      "analytics": {
+        "ppe": {
+          "hatThreshold": 0.5,
+          "vestThreshold": 0.5,
+          "personDetectionThreshold": 0.5
+        }
+      }
+    }
+  }
+}

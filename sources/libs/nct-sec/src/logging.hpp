@@ -1,0 +1,7 @@
+#pragma once
+#include <nct_core/log.hpp>
+#include <fmt/format.h>
+
+namespace nct::sec {
+  constexpr std::string_view LOG_TAG = "sec";
+}

@@ -1,0 +1,11 @@
+{
+  "value": {
+    "people": []
+  },
+  "settings": {
+    "fallThreshold": 0.5,
+    "detectionThreshold": 1.0,
+    "inclusionZones": null,
+    "exclusionZones": null
+  }
+}

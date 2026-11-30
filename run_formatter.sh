@@ -1,0 +1,1 @@
+find sources/ -regex '.*\.\(cpp\|hpp\|h\)' | xargs clang-format -style=file -i

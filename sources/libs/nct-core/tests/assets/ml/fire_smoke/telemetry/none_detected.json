@@ -1,0 +1,23 @@
+{
+  "value": {
+    "fireConfidence": 0.5,
+    "fireStatus": "NOT_DETECTED",
+    "smokeConfidence": 0.5,
+    "smokeStatus": "NOT_DETECTED",
+    "suspectedBox": null
+  },
+  "settings": {
+    "fireThreshold": 0.5,
+    "smokeThreshold": 1.0,
+    "roiRect": {
+      "topLeft": [
+        0.0,
+        0.0
+      ],
+      "bottomRight": [
+        1.0,
+        1.0
+      ]
+    }
+  }
+}

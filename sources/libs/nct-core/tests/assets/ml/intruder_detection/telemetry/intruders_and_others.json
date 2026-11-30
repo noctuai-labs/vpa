@@ -1,0 +1,58 @@
+{
+  "intruders": [
+    {
+      "detectionConfidence": 0.25,
+      "bbox": {
+        "topLeft": {
+          "x": 0.25,
+          "y": 0.25
+        },
+        "bottomRight": {
+          "x": 0.75,
+          "y": 0.75
+        }
+      }
+    },
+    {
+      "detectionConfidence": 0.50,
+      "bbox": {
+        "topLeft": {
+          "x": 0.50,
+          "y": 0.50
+        },
+        "bottomRight": {
+          "x": 0.75,
+          "y": 0.75
+        }
+      }
+    }
+  ],
+  "others": [
+    {
+      "detectionConfidence": 0.50,
+      "bbox": {
+        "topLeft": {
+          "x": 0.75,
+          "y": 0.75
+        },
+        "bottomRight": {
+          "x": 1.0,
+          "y": 1.0
+        }
+      }
+    },
+    {
+      "detectionConfidence": 1.0,
+      "bbox": {
+        "topLeft": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "bottomRight": {
+          "x": 0.125,
+          "y": 0.125
+        }
+      }
+    }
+  ]
+}

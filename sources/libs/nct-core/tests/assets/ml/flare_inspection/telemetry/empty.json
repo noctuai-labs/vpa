@@ -1,0 +1,11 @@
+{
+  "value": {
+    "monitoringZones": {}
+  },
+  "settings": {
+    "fireThreshold": 0.5,
+    "smokeThreshold": 1.0,
+    "monitoringZones": {
+    }
+  }
+}

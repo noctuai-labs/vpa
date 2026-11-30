@@ -1,0 +1,34 @@
+SET(PROJECT_NAME nct_observability)
+
+PROJECT(${PROJECT_NAME} VERSION ${PROJECT_VERSION} LANGUAGES CXX)
+
+ADD_LIBRARY(${PROJECT_NAME}
+        SHARED
+        include/nct_observability/prometheus_client.hpp
+        src/prometheus_client.cpp
+)
+
+CPMAddPackage(
+        NAME prometheus
+        GITHUB_REPOSITORY jupp0r/prometheus-cpp
+        GIT_TAG v1.1.0
+        OPTIONS
+        "ENABLE_TESTING OFF"
+        "ENABLE_PUSH OFF"
+        "ENABLE_COMPRESSION OFF"
+        "CMAKE_POSITION_INDEPENDENT_CODE ON"
+)
+
+TARGET_INCLUDE_DIRECTORIES(${PROJECT_NAME} PRIVATE ${prometheus_BINARY_DIR}/pull/include)
+TARGET_INCLUDE_DIRECTORIES(${PROJECT_NAME} PRIVATE ${prometheus_SOURCE_DIR}/pull/include)
+TARGET_INCLUDE_DIRECTORIES(${PROJECT_NAME} PRIVATE ${prometheus_SOURCE_DIR}/core/include)
+TARGET_INCLUDE_DIRECTORIES(${PROJECT_NAME} PRIVATE ${prometheus_BINARY_DIR}/core/include)
+TARGET_INCLUDE_DIRECTORIES(${PROJECT_NAME} PUBLIC include/)
+
+SET_TARGET_PROPERTIES(${PROJECT_NAME} PROPERTIES LINKER_LANGUAGE CXX)
+
+TARGET_LINK_LIBRARIES(${PROJECT_NAME} nct_core fmt::fmt prometheus-cpp::core prometheus-cpp::pull)
+
+INSTALL(TARGETS ${PROJECT_NAME}
+        LIBRARY
+        DESTINATION ${PROJECT_LIB_INSTALL_DIR})

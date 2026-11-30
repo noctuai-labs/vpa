@@ -1,0 +1,15 @@
+{
+  "model_runners": [
+    {
+      "name": "FallClassifierModelRunner",
+      "display_name": "Fall Classifier"
+    }
+  ],
+  "model_instances": [
+    {
+      "name": "FallClassifierModelInstance",
+      "display_name": "Fall Classifier"
+    }
+  ],
+  "time_unit": "ms"
+}

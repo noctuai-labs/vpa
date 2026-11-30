@@ -1,0 +1,5 @@
+{
+  "fireThreshold": 0.5,
+  "smokeThreshold": 1.0,
+  "roiRect": null
+}

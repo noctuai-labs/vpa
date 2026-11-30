@@ -1,0 +1,7 @@
+{
+  "bedDetectionThreshold": 0.0,
+  "personDetectionThreshold": 0.5,
+  "headDetectionThreshold": 1.0,
+  "inclusionZones": null,
+  "exclusionZones": null
+}

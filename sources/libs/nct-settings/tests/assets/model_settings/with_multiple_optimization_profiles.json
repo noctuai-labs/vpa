@@ -1,0 +1,31 @@
+{
+  "name": "testModel",
+  "path": "some/path/to/file.onnx",
+  "version": "3",
+  "input_tensor_name": "input",
+  "optimization_profiles": [
+    {
+      "min_batch_size": 1,
+      "opt_batch_size": 2,
+      "max_batch_size": 3
+    },
+    {
+      "min_batch_size": 3,
+      "opt_batch_size": 6,
+      "max_batch_size": 9
+    }
+  ],
+  "input_resolution": {
+    "height": 2,
+    "width": 3
+  },
+  "tensor_shapes": {
+    "input": [
+      -1,
+      2,
+      3,
+      100
+    ]
+  },
+  "precision": "FP16"
+}

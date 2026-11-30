@@ -1,0 +1,7 @@
+{
+  "detectionThreshold": 0.5,
+  "detectedClasses": [
+    "BED",
+    "BOAT"
+  ]
+}

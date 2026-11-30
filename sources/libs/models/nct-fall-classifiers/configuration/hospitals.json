@@ -1,0 +1,22 @@
+{
+    "name": "HospitalFallClassifier",
+    "path": "/opt/noctuai/models/fall-classifiers/healthcare/DVC-v2+szpital-v2+Milestone_basic_real+COCO.onnx.enc",
+    "input_tensor_name": "input_image",
+    "version": "1",
+    "tensor_shapes": {
+      "input_image": [-1, 224, 224, 3]
+    },
+    "precision": "FP16",
+    "input_resolution": {
+      "height": 224,
+      "width": 224
+    },
+    "optimization_profiles": [
+      {
+        "min_batch_size": 1,
+        "opt_batch_size": 64,
+        "max_batch_size": 128
+      }
+    ]
+  }
+  

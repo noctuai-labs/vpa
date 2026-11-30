@@ -1,0 +1,17 @@
+set(TEST_PACKAGE_NAME ppe_plugin_tests)
+project(${TEST_PACKAGE_NAME})
+
+ADD_EXECUTABLE(
+        ${TEST_PACKAGE_NAME}
+        test_conditional_crop.cpp
+        main.cpp)
+
+NOCTUAI_ADD_GTEST(${TEST_PACKAGE_NAME})
+
+TARGET_INCLUDE_DIRECTORIES(${TEST_PACKAGE_NAME} PRIVATE ../include)
+TARGET_LINK_LIBRARIES(${TEST_PACKAGE_NAME} noctuai_ppe)
+
+add_test(
+        NAME ${TEST_PACKAGE_NAME}
+        COMMAND ${TEST_PACKAGE_NAME}
+)

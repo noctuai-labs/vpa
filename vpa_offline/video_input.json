@@ -1,0 +1,23 @@
+{
+  "VPA_offline_input": {
+    "stream": {
+      "uri": "file:///workspace/your_file.mp4"
+    },
+    "analytics": {
+      "FireSmoke": {
+        "fireThreshold": 0.6,
+        "smokeThreshold": 0.7,
+        "roiRect": {
+          "topLeft": [
+            0,
+            0
+          ],
+          "bottomRight": [
+            1,
+            1
+          ]
+        }
+      }
+    }
+  }
+}

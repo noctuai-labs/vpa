@@ -1,0 +1,21 @@
+{
+  "intruderDetectionThreshold": 0.75,
+  "inclusionZones": [
+    {
+      "points": [
+        {
+          "x": 0.0,
+          "y": 0.0
+        },
+        {
+          "x": 0.25,
+          "y": 0.25
+        },
+        {
+          "x": 0.5,
+          "y": 0.5
+        }
+      ]
+    }
+  ]
+}

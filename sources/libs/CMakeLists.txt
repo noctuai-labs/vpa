@@ -1,0 +1,15 @@
+ADD_SUBDIRECTORY(nct-core)
+ADD_SUBDIRECTORY(nct-gstreamer)
+ADD_SUBDIRECTORY(nct-deepstream)
+ADD_SUBDIRECTORY(nct-kafka)
+ADD_SUBDIRECTORY(nct-administration)
+ADD_SUBDIRECTORY(nct-observability)
+
+ADD_SUBDIRECTORY(nct-tensorrt)
+ADD_SUBDIRECTORY(nct-opencv)
+ADD_SUBDIRECTORY(nct-json)
+ADD_SUBDIRECTORY(nct-settings)
+ADD_SUBDIRECTORY(nct-communication)
+ADD_SUBDIRECTORY(nct-sec)
+
+ADD_SUBDIRECTORY(models)

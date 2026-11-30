@@ -1,0 +1,11 @@
+{
+  "value": {
+    "detections": []
+  },
+  "settings": {
+    "detectionThreshold": 0.5,
+    "detectedClasses": [
+      "PERSON"
+    ]
+  }
+}

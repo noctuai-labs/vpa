@@ -1,0 +1,21 @@
+{
+  "name": "AppearanceAnomalyCombinedClassifier",
+  "path": "/opt/noctuai/models/action-classifiers/st_gcn.onnx.enc",
+  "input_tensor_name": "sequences",
+  "version": "2",
+  "tensor_shapes": {
+    "sequences": [-1, 2, 80, 18, 1]
+  },
+  "input_resolution": {
+    "height": 0,
+    "width": 0
+  },
+  "precision": "FP16",
+  "optimization_profiles": [
+    {
+      "min_batch_size": 1,
+      "opt_batch_size": 1,
+      "max_batch_size": 128
+    }
+  ]
+}

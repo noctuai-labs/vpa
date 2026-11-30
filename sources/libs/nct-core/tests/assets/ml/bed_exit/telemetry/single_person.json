@@ -1,0 +1,40 @@
+{
+  "value": {
+    "people": [
+      {
+        "id": 2,
+        "detectionConfidence": 1.0,
+        "bbox": {
+          "topLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 1
+          }
+        },
+        "absoluteBbox": {
+          "bottomRight": {
+            "x": 1920,
+            "y": 1080
+          },
+          "topLeft": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "label": "PERSON"
+      }
+    ],
+    "beds": [],
+    "heads": []
+  },
+  "settings": {
+    "personDetectionThreshold": 0.5,
+    "headDetectionThreshold": 1.0,
+    "bedDetectionThreshold": 0.0,
+    "inclusionZones": null,
+    "exclusionZones": null
+  }
+}

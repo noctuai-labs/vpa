@@ -1,0 +1,1 @@
+/opt/noctuai/bin/video_processing_app --offline -s /workspace/video_input.json --sink_mode=JPEG_FILE

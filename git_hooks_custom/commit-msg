@@ -1,0 +1,20 @@
+#!/bin/sh
+
+# A customized hook script to check the commit log message.
+# It uses NPM package called "commitlint" to check if a
+# commit log message meets the conventional commit format
+# (https://www.conventionalcommits.org/en/v1.0.0/) used by
+# other NPM package "semantic-release" which is used in this
+# repository workflow to create tags
+
+cat $1 | egrep "^[^#]" | npx commitlint
+
+
+lint_status=$?
+if [ $lint_status -ne 0 ] ; then
+    RED='\033[0;31m'
+    NC='\033[0m' # No Color
+    echo "${RED}git commit aborted ${NC}- please fix a commit message to meet conventional commit format";
+fi
+
+exit $lint_status

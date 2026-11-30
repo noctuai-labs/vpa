@@ -1,0 +1,23 @@
+{
+  "message" : {
+    "timestamp" : "2022-09-14T19:47:47.163+00:00",
+    "system" : "Backend",
+    "payload" : {
+      "action" : "START",
+      "streamID" : "FallDetectionCam",
+      "appID" : "AppID",
+      "stream" : {
+        "uri" : "rtsp://192.0.2.10:554/stream",
+        "username" : "camera-user",
+        "password" : "replace-me"
+      },
+      "analytics" : [ "FallDetection" ],
+      "analytics_settings" : {
+        "FallDetection" : {
+          "detectionThreshold" : 0.7,
+          "fallThreshold" : 0.9
+        }
+      }
+    }
+  }
+}

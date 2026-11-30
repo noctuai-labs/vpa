@@ -1,0 +1,7 @@
+# Running on windows (deprecated)
+
+Application ran under WSL.
+
+1. On WSL, the `nv4l2decoder` plugin - which runs h264/h265 decoding on the GPU side, does not work. It simply produces problems that `/dev/nvidia0 was not found`. This resource does not exist under WSL environment (`nvidia-smi` works fine, and container has granted access to the GPU). Hence that, we were forced to enable software decoding (where skipping frames does not work :) - but this looks like less of a problem).  
+2. Under WSL there is no `unified CUDA memory`. And because we run inside the Ubuntu based docker container the `auto` features of Deepstream components automatically switching memory type to `device` simply don't have a clue if it's running under Windows OS. So, its' required to set on the `nvurisrcbin` and in `nvsrtreammux` set `cuda-memory` related properties to `cuda-device`. Also this step is required if running software decoding.
+3. Default Deepstream packages provide shared library (`libnvdsgst_deepstream_bins.so`) which provides also `nvurisrcbin` plugin happens to link to some EGL libraries. And EGL is not supported in Windows. In order to overcome this problem we had to build and override those libs to remove EGL backend. [nvdsgst_infer-wsl2 GitHub link](https://github.com/sylvain-prevost/nvdsgst_infer-wsl2). Please note, EGL backend is only required for Jetson.

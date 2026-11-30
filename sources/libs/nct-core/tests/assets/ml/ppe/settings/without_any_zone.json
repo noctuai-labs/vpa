@@ -1,0 +1,7 @@
+{
+  "personDetectionThreshold": 0.0,
+  "hatThreshold": 0.5,
+  "vestThreshold": 1.0,
+  "inclusionZones": null,
+  "exclusionZones": null
+}

@@ -1,0 +1,55 @@
+{
+  "model_runners": [
+    {
+      "name": "YoloxTinyModelRunnerBenchmark",
+      "display_name": "YoloX Tiny"
+    },
+    {
+      "name": "YoloxSModelRunnerBenchmark",
+      "display_name": "YoloX S"
+    },
+    {
+      "name": "YoloxMModelRunnerBenchmark",
+      "display_name": "YoloX M"
+    },
+    {
+      "name": "YoloxLModelRunnerBenchmark",
+      "display_name": "YoloX L"
+    },
+    {
+      "name": "YoloxXModelRunnerBenchmark",
+      "display_name": "YoloX X"
+    },
+    {
+      "name": "Yolov5sModelRunnerBenchmark",
+      "display_name": "YoloV5 S"
+    }
+  ],
+  "model_instances": [
+    {
+      "name": "YoloxTinyModelInstanceBenchmark",
+      "display_name": "YoloX Tiny"
+    },
+    {
+      "name": "YoloxSModelInstanceBenchmark",
+      "display_name": "YoloX S"
+    },
+    {
+      "name": "YoloxMModelInstanceBenchmark",
+      "display_name": "YoloX M"
+    },
+    {
+      "name": "YoloxLModelInstanceBenchmark",
+      "display_name": "YoloX L"
+    },
+    {
+      "name": "YoloxXModelInstanceBenchmark",
+      "display_name": "YoloX X"
+    },
+    {
+      "name": "Yolov5sModelInstanceBenchmark",
+      "display_name": "YoloV5 S"
+    }
+  ],
+  "time_unit": "ms"
+}

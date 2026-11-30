@@ -1,0 +1,23 @@
+{
+    "name": "FireSmokeStandard2nd",
+    "path": "/opt/noctuai/models/fire-smoke/fire-smoke-classifier.onnx.enc",
+    "input_tensor_name": "input_1",
+    "version": "2",
+    "tensor_shapes": {
+      "input_1": [-1, 240, 240, 3],
+      "output_1": [-1],
+      "output_2": [-1]
+    },
+    "precision": "FP16",
+    "input_resolution": {
+      "height": 240,
+      "width": 240
+    },
+    "optimization_profiles": [
+      {
+        "min_batch_size": 1,
+        "opt_batch_size": 20,
+        "max_batch_size": 40
+      }
+    ]
+  }

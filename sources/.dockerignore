@@ -1,0 +1,6 @@
+build/
+.packages/
+.vscode/
+.idea/
+.local_config/
+cmake-*/

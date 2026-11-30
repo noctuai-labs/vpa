@@ -1,0 +1,24 @@
+{
+  "name": "Yolox_s_bed_exit",
+  "path": "/opt/noctuai/models/detectors/healthcare/yolox_bed_exit.onnx.enc",
+  "input_tensor_name": "images",
+  "version": "0",
+  "tensor_shapes": {
+    "images": [-1, 352, 608, 3],
+    "boxes": [-1, 4389, 4],
+    "classes": [-1, 4389, 1],
+    "scores":[-1, 4389, 1]
+  },
+  "precision": "FP16",
+  "input_resolution": {
+    "height": 352,
+    "width": 608
+  },
+  "optimization_profiles": [
+    {
+      "min_batch_size": 1,
+      "opt_batch_size": 1,
+      "max_batch_size": 40
+    }
+  ]
+}

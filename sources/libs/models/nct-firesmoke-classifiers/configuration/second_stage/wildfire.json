@@ -1,0 +1,30 @@
+{
+  "name": "WildfireCls",
+  "path": "/opt/noctuai/models/fire-smoke/wildfire_cls.onnx.enc",
+  "input_tensor_name": "input",
+  "version": "3",
+  "tensor_shapes": {
+    "input": [
+      -1,
+      3,
+      448,
+      448
+    ],
+    "output": [
+      -1,
+      2
+    ]
+  },
+  "precision": "FP16",
+  "input_resolution": {
+    "height": 448,
+    "width": 448
+  },
+  "optimization_profiles": [
+    {
+      "min_batch_size": 1,
+      "opt_batch_size": 1,
+      "max_batch_size": 40
+    }
+  ]
+}

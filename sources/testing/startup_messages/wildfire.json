@@ -1,0 +1,23 @@
+{
+  "message" : {
+    "timestamp" : "2022-09-14T19:47:47.163+00:00",
+    "system" : "Backend",
+    "payload" : {
+      "action" : "START",
+      "streamID" : "WildfireCam",
+      "appID" : "AppID",
+      "stream" : {
+        "uri" : "rtsp://192.0.2.10:554/stream",
+        "username" : "camera-user",
+        "password" : "replace-me"
+      },
+      "analytics" : [ "Wildfire" ],
+      "analytics_settings" : {
+        "Wildfire" : {
+          "fireThreshold": 0.9,
+          "smokeThreshold": 0.8
+        }
+      }
+    }
+  }
+}

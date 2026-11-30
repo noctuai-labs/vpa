@@ -1,0 +1,9 @@
+{
+  "analytics": [
+    "FireSmoke"
+  ],
+  "appID": "aecdd78a-2873-11ed-a261-0242ac120002",
+  "compute": "gpu",
+  "maxStreams": 40,
+  "state": "READY"
+}

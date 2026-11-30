@@ -1,0 +1,12 @@
+{
+    "message": {
+        "timestamp": "2022-09-14T19:47:47.163+00:00",
+        "system": "Backend",
+        "payload": {
+            "action": "START",
+            "appID": "appID",
+            "streamID": "Dahua",
+            "analytic": "PPE"
+        }
+    }
+}

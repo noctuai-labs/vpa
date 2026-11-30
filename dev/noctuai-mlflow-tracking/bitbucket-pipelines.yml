@@ -1,0 +1,25 @@
+image: python:3.8
+
+pipelines:
+  default:
+    - parallel:
+      - step:
+          name: Lint
+          script:
+            - pip install -e .[lint]
+            - make lint
+      - step:
+          name: Test
+          caches:
+            - pip
+          script:
+            - pip install --upgrade pip
+            - pip install -e .[test]
+            - make test
+      - step:
+          name: Import components
+          caches:
+            - pip
+          script:
+            - pip install .
+            - python -c "import os; os.chdir('/'); from nct_mlflow_tracking import MLFlowTracker, AzureRegistryClient"

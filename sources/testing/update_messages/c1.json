@@ -1,0 +1,20 @@
+{
+  "message" : {
+    "timestamp" : "2022-09-14T19:47:47.163+00:00",
+    "system" : "Backend",
+    "payload" : {
+      "action" : "UPDATE",
+      "streamID" : "C1",
+      "appID" : "AppID",
+      "analytics" : [ "PPE" ],
+      "analytics_settings" : {
+        "PPE" : {
+          "personDetectionThreshold" : 0.7,
+          "hatThreshold" : 0.5,
+          "vestThreshold" : 0.5,
+          "exclusionZones": [[[0, 0], [0.5, 0], [0.5, 1], [0, 1]]]
+        }
+      }
+    }
+  }
+}

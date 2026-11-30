@@ -1,0 +1,6 @@
+{
+  "appID": "98f95bd5-1302-4c76-aef7-bad6e7269cb7",
+  "requestID": "aecdd78a-2873-11ed-a261-0242ac120002",
+  "status": "CannotChangeStreamSource",
+  "details": "Cannot change already connected stream source. More details..."
+}

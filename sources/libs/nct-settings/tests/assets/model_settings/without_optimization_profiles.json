@@ -1,0 +1,20 @@
+{
+  "name": "testModel",
+  "path": "some/path/to/file.onnx",
+  "version": "3",
+  "input_tensor_name": "input",
+  "input_resolution": {
+    "height": 2,
+    "width": 3
+  },
+  "tensor_shapes": {
+    "input": [
+      3,
+      2,
+      3,
+      100
+    ]
+  },
+  "precision": "FP32",
+  "optimization_profiles": []
+}
