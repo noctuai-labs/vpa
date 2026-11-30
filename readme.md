@@ -189,7 +189,6 @@ Directory `.engine-cache/` stores alredy build TRT engines, it should not be del
 ## Other topics
 
 1. [Pipeline](docs/video_processing_app.md)
-2. [Milestone](docs/milestone.md)
 
 ## Models and test data
 
