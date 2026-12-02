@@ -199,3 +199,8 @@ and fixtures separately where the build, container or tests expect them.
 ## License
 
 The project code is available for research and commercial use under the [GNU Affero General Public License version 3 only](LICENSE) (`AGPL-3.0-only`). We also offer a separate Enterprise license for use of our code on proprietary terms. Third-party components retain their respective licenses.
+
+
+## Public training datasets
+
+[Download the Noctuai project datasets on Google Drive](https://drive.google.com/drive/folders/1M8r6p14EwQXQ1n--ThCsZk-4T4bJw6UL). The 2 December 2026 sample contains four synthetic fire and smoke images and their 15 annotations. The archive includes the dataset description, attribution and CC BY 4.0 license. Project: POIR.01.01.01-00-0611/20.
